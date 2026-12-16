@@ -1,4 +1,4 @@
-import { t, onLanguageChange } from './i18n.js?v=bilingual-20261203';
+import { t, onLanguageChange } from './i18n.js?v=report-arxiv-20261216-v2';
 import { models, comparisons } from './comparison-data.mjs?v=deepseek-advancedif-20261201';
 const table = document.querySelector('#comparison-table');
 const format = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });

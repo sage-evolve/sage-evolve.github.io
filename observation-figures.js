@@ -1,4 +1,4 @@
-import { t, onLanguageChange } from './i18n.js?v=bilingual-20261203';
+import { t, onLanguageChange } from './i18n.js?v=report-arxiv-20261216-v2';
 import { observationVersions } from './observation-data.mjs?v=observation-clean-20261125';
 
 const story = document.querySelector('#observation');

@@ -1,4 +1,4 @@
-import { t, onLanguageChange } from './i18n.js?v=bilingual-20261203';
+import { t, onLanguageChange } from './i18n.js?v=report-arxiv-20261216-v2';
 import { models, benchmarks } from './overview-benchmarks-data.mjs?v=qwen-axis-labels-20261203-r2';
 
 const root = document.querySelector('#overview-benchmarks');

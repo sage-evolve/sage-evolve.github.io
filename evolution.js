@@ -1,4 +1,4 @@
-import { t, onLanguageChange } from './i18n.js?v=bilingual-20261203';
+import { t, onLanguageChange } from './i18n.js?v=report-arxiv-20261216-v2';
 import { stages, benchmarks } from './evolution-data.mjs?v=named-baseline-20261203';
 
 const grid = document.querySelector('#evolution-grid');

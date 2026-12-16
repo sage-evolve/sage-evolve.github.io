@@ -1,4 +1,4 @@
-import {cloneOriginal, originalText} from './interactive-i18n.js?v=interactive-en-20261203';
+import {cloneOriginal, originalText} from './interactive-i18n.js?v=report-arxiv-20261216-v2';
 import { createDemoReader } from './demo-interaction.js?v=shared-frame-1';
 import { evolutionCases, evolutionPhases } from './reading-evolution-data.mjs?v=feedback-1';
 

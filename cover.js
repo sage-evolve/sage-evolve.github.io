@@ -1,4 +1,4 @@
-import { t, onLanguageChange } from './i18n.js?v=bilingual-20261203';
+import { t, onLanguageChange } from './i18n.js?v=report-arxiv-20261216-v2';
 import { polarAngle, makeRoute, sampleTrip, HOLD_SECONDS, TRIP } from './cover-orbit-motion.mjs';
 import { advancePresentation, presentationFrame, coverTimeline, coverGroupFrame } from './cover-presentation-motion.mjs?v=fixed-subtitle-20261125';
 

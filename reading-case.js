@@ -1,10 +1,10 @@
-import {originalText} from './interactive-i18n.js?v=interactive-en-20261203';
-import {onLanguageChange} from './i18n.js?v=bilingual-20261203';
+import {originalText} from './interactive-i18n.js?v=report-arxiv-20261216-v2';
+import {onLanguageChange} from './i18n.js?v=report-arxiv-20261216-v2';
 import { mountDemoTransport } from './demo-interaction.js?v=shared-frame-1';
 import { documents, claims, getAnalysisSummary } from './reading-case-data.mjs?v=material-library-1';
 import { initMaterialLibrary } from './reading-materials.js?v=shared-frame-1';
 import { createEvolutionTimeline, evolutionCases, isNearMiss, retainedSources } from './reading-evolution-data.mjs?v=feedback-1';
-import { mountFeedback } from './reading-feedback.js?v=interactive-en-20261203';
+import { mountFeedback } from './reading-feedback.js?v=report-arxiv-20261216-v2';
 
 const root = document.querySelector('#reading-case');
 if (root) initReadingCase(root);

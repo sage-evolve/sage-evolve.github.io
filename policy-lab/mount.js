@@ -1,4 +1,4 @@
-import {localizeInteractiveRoot} from '../interactive-i18n.js?v=interactive-en-20261203';
+import {localizeInteractiveRoot} from '../interactive-i18n.js?v=report-arxiv-20261216-v2';
 import {mountStrategyLab} from './app.js?v=interactive-en-20261203';
 import {attachStrategyScroll} from './page-scroll.mjs?v=demo-playbar-20261201';
 const host=document.getElementById('policy-observatory');

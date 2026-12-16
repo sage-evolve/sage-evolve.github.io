@@ -1,10 +1,10 @@
-import {onLanguageChange} from './i18n.js?v=bilingual-20261203';
+import {onLanguageChange} from './i18n.js?v=report-arxiv-20261216-v2';
 import { bookTree, bookSections, bookMeta } from './math-book-index.mjs?v=book-a-1';
 import { mountDemoTransport, createDemoReader } from './demo-interaction.js?v=shared-frame-1';
 import { textbookTree, evidence } from './math-case-data.mjs?v=expanded-directory-1';
 import { duration, clamp, snapshot, phaseTime, isMathNearMiss } from './math-evolution-timeline.mjs?v=math-feedback-1';
 import { mathEvolutionCases } from './math-evolution-data.mjs?v=math-feedback-1';
-import { mountFeedback } from './reading-feedback.js?v=interactive-en-20261203';
+import { mountFeedback } from './reading-feedback.js?v=report-arxiv-20261216-v2';
 
 const root = document.querySelector('#math-learning-case');
 const $ = selector => root.querySelector(selector);
