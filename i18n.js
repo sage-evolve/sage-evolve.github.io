@@ -11,7 +11,6 @@ export const onLanguageChange = listener => window.addEventListener('languagecha
 const copy = [
   ['.skip-link', 'Skip to main content'],
   ['#toc-toggle, #toc-title', 'Contents'],
-  ['.report-link span', 'Technical report'],
   ['.toc-link[href="#overview"]', 'Overview'],
   ['.toc-link[href="#introduction"]', 'Framework'],
   ['.toc-link[href="#mechanism"]', 'Dual-loop mechanism'],

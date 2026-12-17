@@ -41,10 +41,9 @@ svg { display: block; }
 .brand-hyphen { font-weight: 400; color: var(--blue); }
 .resource-links { display: flex; align-items: center; gap: 16px; margin-left: auto; }
 .resource-link { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 40px; border-radius: 5px; color: var(--ink); font-size: .875rem; white-space: nowrap; }
-.resource-link img, .resource-icon { display: block; flex-shrink: 0; object-fit: contain; }
+.resource-link img { display: block; flex-shrink: 0; object-fit: contain; }
 a.resource-link:hover { color: var(--blue); }
 a.resource-link:hover img { opacity: .8; }
-.report-link { white-space: nowrap; font-size: .875rem; }
 .language-switch { display: inline-flex; align-items: center; flex-shrink: 0; gap: 2px; padding: 3px; border: 1px solid #adc6ff; border-radius: 999px; background: #fff; box-shadow: 0 3px 12px #3864ab14; font-size: .8125rem; }
 .language-switch button { min-width: 42px; min-height: 26px; padding: 2px 7px; border: 0; border-radius: 999px; background: transparent; color: #63718a; line-height: 1.4; transition: background-color .15s, color .15s, box-shadow .15s; }
 .language-switch button:hover { background: #f0f5ff; color: #245de7; }
@@ -363,7 +362,6 @@ dialog > .button { width: 100%; margin-top: 28px; }
   .resource-links { margin-left: 0; }
   .toc-toggle { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 7px 13px; margin-left: auto; border: 1px solid var(--line); border-radius: 6px; background: transparent; font-size: .875rem; color: var(--blue); }
   .toc-toggle:hover { background: #edf3fc; }
-  .report-link { margin-left: 0; }
   .page-toc { inset: 0 auto 0 0; z-index: 50; width: 260px; padding: 26px 24px; border-right: 0; box-shadow: 15px 0 60px #15366515; visibility: hidden; transform: translateX(-100%); transition: transform .25s, visibility .25s; }
   .toc-heading { padding-left: 16px; margin-bottom: 28px; }
   .toc-heading h2 { font-size: 1rem; }
